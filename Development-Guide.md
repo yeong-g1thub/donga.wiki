@@ -36,6 +36,7 @@
 - 민감한 정보나 비밀번호가 포함되지 않았는가?
 
 ## 6. 관련 문서
--
+- [Getting Started](https://github.com/yeong-g1thub/donga/wiki/Getting-Started)
+- [Troubleshooting](https://github.com/yeong-g1thub/donga/wiki/Troubleshooting)
 
 _추후 수정이 이루어질 수 있습니다. (2026.11.01)_
