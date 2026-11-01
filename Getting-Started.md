@@ -21,6 +21,7 @@
 4. 문제가 발생하면 Troubleshooting 문서를 확인합니다.
 
 ## 5. 관련 문서
-- 
+- [Development Guide](https://github.com/yeong-g1thub/donga/wiki/Development-Guide)
+- [Troubleshooting](https://github.com/yeong-g1thub/donga/wiki/Troubleshooting)
 
 _추후 수정이 이루어질 수 있습니다. (2026.11.01)_
